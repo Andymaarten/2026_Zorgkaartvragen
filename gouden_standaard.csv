@@ -1,6 +1,6 @@
 kaart;AP;label;juist;opmerking
 001;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; eerder kind <P10/FGR"
-001;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+001;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 001;AP003;Asherman in anamnese;0;
 001;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 001;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -20,7 +20,7 @@ kaart;AP;label;juist;opmerking
 001;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 001;AP022;Dysmaturiteit in anamnese;1;
 001;AP023;Epilepsie met medicatie;0;
-001;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+001;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 001;AP025;Eerder kind met GBS-ziekte;0;
 001;AP026;GBS-urie in de huidige zwangerschap;0;
 001;AP027;Bichoriale gemelli;0;
@@ -57,7 +57,7 @@ kaart;AP;label;juist;opmerking
 001;AP066;Antifosfolipidensyndroom (APS);0;
 001;AP068;Gebruik van TNF-alfa-remmers;0;
 001;AP069;Roken in de zwangerschap;0;
-001;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+001;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 001;AP071;Congenitale uterusanomalie;0;
 001;AP072;Trombocytopenie;0;
 001;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -74,12 +74,12 @@ kaart;AP;label;juist;opmerking
 001;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 001;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 001;AP088;Congenitale afwijking bij eerder kind;0;
-001;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-001;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-001;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-001;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+001;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+001;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+001;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+001;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 002;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-002;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+002;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 002;AP003;Asherman in anamnese;0;
 002;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 002;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -99,7 +99,7 @@ kaart;AP;label;juist;opmerking
 002;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 002;AP022;Dysmaturiteit in anamnese;1;
 002;AP023;Epilepsie met medicatie;0;
-002;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+002;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;1;v6 voorstel 27-11: eerdere zwangerschap: PE bij 35+5, inleiding 36+1 (ernstige PE i.a.)
 002;AP025;Eerder kind met GBS-ziekte;0;
 002;AP026;GBS-urie in de huidige zwangerschap;0;
 002;AP027;Bichoriale gemelli;0;
@@ -136,7 +136,7 @@ kaart;AP;label;juist;opmerking
 002;AP066;Antifosfolipidensyndroom (APS);0;
 002;AP068;Gebruik van TNF-alfa-remmers;0;
 002;AP069;Roken in de zwangerschap;0;
-002;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+002;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 002;AP071;Congenitale uterusanomalie;0;
 002;AP072;Trombocytopenie;0;
 002;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -153,10 +153,10 @@ kaart;AP;label;juist;opmerking
 002;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 002;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 002;AP088;Congenitale afwijking bij eerder kind;0;
-002;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-002;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-002;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-002;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+002;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+002;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+002;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+002;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 003;AP001;Risicofactoren pre-eclampsie (Ascal);;kaart 3 niet beoordeeld
 003;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;;kaart 3 niet beoordeeld
 003;AP003;Asherman in anamnese;;kaart 3 niet beoordeeld
@@ -237,7 +237,7 @@ kaart;AP;label;juist;opmerking
 003;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
 003;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
 004;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-004;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+004;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 004;AP003;Asherman in anamnese;0;
 004;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 004;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -257,7 +257,7 @@ kaart;AP;label;juist;opmerking
 004;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 004;AP022;Dysmaturiteit in anamnese;0;
 004;AP023;Epilepsie met medicatie;0;
-004;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+004;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;1;v6 voorstel 27-11: eerdere zwangerschap: PIH, overname 37+4 en inleiding
 004;AP025;Eerder kind met GBS-ziekte;0;
 004;AP026;GBS-urie in de huidige zwangerschap;0;
 004;AP027;Bichoriale gemelli;0;
@@ -294,7 +294,7 @@ kaart;AP;label;juist;opmerking
 004;AP066;Antifosfolipidensyndroom (APS);0;
 004;AP068;Gebruik van TNF-alfa-remmers;0;
 004;AP069;Roken in de zwangerschap;0;
-004;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+004;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 004;AP071;Congenitale uterusanomalie;0;
 004;AP072;Trombocytopenie;0;
 004;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -311,12 +311,12 @@ kaart;AP;label;juist;opmerking
 004;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 004;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 004;AP088;Congenitale afwijking bij eerder kind;0;
-004;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-004;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-004;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-004;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+004;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+004;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+004;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+004;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 005;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; leeftijd ≥40"
-005;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+005;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 005;AP003;Asherman in anamnese;0;
 005;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 005;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -336,7 +336,7 @@ kaart;AP;label;juist;opmerking
 005;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 005;AP022;Dysmaturiteit in anamnese;0;
 005;AP023;Epilepsie met medicatie;0;
-005;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+005;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 005;AP025;Eerder kind met GBS-ziekte;0;
 005;AP026;GBS-urie in de huidige zwangerschap;0;
 005;AP027;Bichoriale gemelli;0;
@@ -373,7 +373,7 @@ kaart;AP;label;juist;opmerking
 005;AP066;Antifosfolipidensyndroom (APS);0;
 005;AP068;Gebruik van TNF-alfa-remmers;0;
 005;AP069;Roken in de zwangerschap;0;
-005;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+005;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 005;AP071;Congenitale uterusanomalie;0;
 005;AP072;Trombocytopenie;0;
 005;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -390,10 +390,10 @@ kaart;AP;label;juist;opmerking
 005;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 005;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 005;AP088;Congenitale afwijking bij eerder kind;0;
-005;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-005;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-005;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-005;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+005;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+005;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+005;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+005;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 006;AP001;Risicofactoren pre-eclampsie (Ascal);0;
 006;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
 006;AP003;Asherman in anamnese;0;
@@ -553,7 +553,7 @@ kaart;AP;label;juist;opmerking
 007;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
 007;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
 008;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-008;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+008;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 008;AP003;Asherman in anamnese;0;
 008;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 008;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -573,7 +573,7 @@ kaart;AP;label;juist;opmerking
 008;AP020;Drugsgebruik;1;v6 samengevoegd uit AP020=1, AP021=0
 008;AP022;Dysmaturiteit in anamnese;0;
 008;AP023;Epilepsie met medicatie;0;
-008;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+008;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 008;AP025;Eerder kind met GBS-ziekte;0;
 008;AP026;GBS-urie in de huidige zwangerschap;0;
 008;AP027;Bichoriale gemelli;0;
@@ -610,7 +610,7 @@ kaart;AP;label;juist;opmerking
 008;AP066;Antifosfolipidensyndroom (APS);0;
 008;AP068;Gebruik van TNF-alfa-remmers;0;
 008;AP069;Roken in de zwangerschap;0;
-008;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+008;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 008;AP071;Congenitale uterusanomalie;0;
 008;AP072;Trombocytopenie;0;
 008;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -627,12 +627,12 @@ kaart;AP;label;juist;opmerking
 008;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 008;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 008;AP088;Congenitale afwijking bij eerder kind;0;
-008;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-008;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-008;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-008;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+008;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+008;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+008;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+008;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 009;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-009;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+009;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 009;AP003;Asherman in anamnese;0;
 009;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 009;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -652,7 +652,7 @@ kaart;AP;label;juist;opmerking
 009;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 009;AP022;Dysmaturiteit in anamnese;0;
 009;AP023;Epilepsie met medicatie;0;
-009;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+009;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 009;AP025;Eerder kind met GBS-ziekte;0;
 009;AP026;GBS-urie in de huidige zwangerschap;0;
 009;AP027;Bichoriale gemelli;0;
@@ -689,7 +689,7 @@ kaart;AP;label;juist;opmerking
 009;AP066;Antifosfolipidensyndroom (APS);0;
 009;AP068;Gebruik van TNF-alfa-remmers;0;
 009;AP069;Roken in de zwangerschap;0;
-009;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+009;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 009;AP071;Congenitale uterusanomalie;0;
 009;AP072;Trombocytopenie;0;
 009;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -706,12 +706,12 @@ kaart;AP;label;juist;opmerking
 009;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 009;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 009;AP088;Congenitale afwijking bij eerder kind;0;0 (was 1): kaart zegt 'Cong. afw. man -' en 'Cong. afw. vrouw geen'
-009;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-009;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-009;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-009;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+009;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+009;AP090;GUO-indicatie (huidige zwangerschap);1;v6 voorstel 27-11: SUA op TTSEO, verwijzing GUO2
+009;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+009;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 010;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-010;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+010;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 010;AP003;Asherman in anamnese;0;
 010;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 010;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -731,7 +731,7 @@ kaart;AP;label;juist;opmerking
 010;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 010;AP022;Dysmaturiteit in anamnese;0;
 010;AP023;Epilepsie met medicatie;1;
-010;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+010;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 010;AP025;Eerder kind met GBS-ziekte;0;
 010;AP026;GBS-urie in de huidige zwangerschap;0;
 010;AP027;Bichoriale gemelli;0;
@@ -768,7 +768,7 @@ kaart;AP;label;juist;opmerking
 010;AP066;Antifosfolipidensyndroom (APS);0;
 010;AP068;Gebruik van TNF-alfa-remmers;0;
 010;AP069;Roken in de zwangerschap;0;
-010;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+010;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 010;AP071;Congenitale uterusanomalie;0;
 010;AP072;Trombocytopenie;0;
 010;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -785,10 +785,10 @@ kaart;AP;label;juist;opmerking
 010;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 010;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 010;AP088;Congenitale afwijking bij eerder kind;0;
-010;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-010;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-010;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-010;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+010;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+010;AP090;GUO-indicatie (huidige zwangerschap);1;v6 voorstel 27-11: zorgpad: GUO i.v.m. anti-epileptica
+010;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+010;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 011;AP001;Risicofactoren pre-eclampsie (Ascal);0;
 011;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
 011;AP003;Asherman in anamnese;0;
@@ -869,7 +869,7 @@ kaart;AP;label;juist;opmerking
 011;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
 011;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
 012;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-012;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+012;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 012;AP003;Asherman in anamnese;1;
 012;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 012;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -889,7 +889,7 @@ kaart;AP;label;juist;opmerking
 012;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 012;AP022;Dysmaturiteit in anamnese;0;
 012;AP023;Epilepsie met medicatie;0;
-012;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+012;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 012;AP025;Eerder kind met GBS-ziekte;0;
 012;AP026;GBS-urie in de huidige zwangerschap;0;
 012;AP027;Bichoriale gemelli;0;
@@ -926,7 +926,7 @@ kaart;AP;label;juist;opmerking
 012;AP066;Antifosfolipidensyndroom (APS);0;
 012;AP068;Gebruik van TNF-alfa-remmers;0;
 012;AP069;Roken in de zwangerschap;0;
-012;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+012;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 012;AP071;Congenitale uterusanomalie;0;
 012;AP072;Trombocytopenie;0;
 012;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -943,12 +943,12 @@ kaart;AP;label;juist;opmerking
 012;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 012;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 012;AP088;Congenitale afwijking bij eerder kind;0;
-012;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-012;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-012;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-012;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+012;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+012;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+012;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+012;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 013;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-013;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+013;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 013;AP003;Asherman in anamnese;0;
 013;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 013;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -968,7 +968,7 @@ kaart;AP;label;juist;opmerking
 013;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 013;AP022;Dysmaturiteit in anamnese;0;
 013;AP023;Epilepsie met medicatie;0;
-013;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+013;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 013;AP025;Eerder kind met GBS-ziekte;0;
 013;AP026;GBS-urie in de huidige zwangerschap;0;
 013;AP027;Bichoriale gemelli;0;
@@ -1005,7 +1005,7 @@ kaart;AP;label;juist;opmerking
 013;AP066;Antifosfolipidensyndroom (APS);0;
 013;AP068;Gebruik van TNF-alfa-remmers;0;
 013;AP069;Roken in de zwangerschap;0;
-013;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+013;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 013;AP071;Congenitale uterusanomalie;0;
 013;AP072;Trombocytopenie;0;
 013;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1021,13 +1021,13 @@ kaart;AP;label;juist;opmerking
 013;AP085;Acute fatty liver of pregnancy in anamnese;0;
 013;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 013;AP087;ABO-bloedgroepantagonisme in anamnese;0;
-013;AP088;Congenitale afwijking bij eerder kind;1;v6 verscherpt: nakijken of de positieve bevinding niet uit de huidige zwangerschap komt
-013;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-013;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-013;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-013;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+013;AP088;Congenitale afwijking bij eerder kind;1;"v6 verscherpt: nakijken of de positieve bevinding niet uit de huidige zwangerschap komt; nagekeken 27-11: blijft 1"
+013;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+013;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+013;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+013;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 014;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-014;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+014;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 014;AP003;Asherman in anamnese;0;
 014;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 014;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1047,7 +1047,7 @@ kaart;AP;label;juist;opmerking
 014;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 014;AP022;Dysmaturiteit in anamnese;0;
 014;AP023;Epilepsie met medicatie;0;
-014;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+014;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 014;AP025;Eerder kind met GBS-ziekte;0;
 014;AP026;GBS-urie in de huidige zwangerschap;0;
 014;AP027;Bichoriale gemelli;0;
@@ -1084,7 +1084,7 @@ kaart;AP;label;juist;opmerking
 014;AP066;Antifosfolipidensyndroom (APS);0;
 014;AP068;Gebruik van TNF-alfa-remmers;0;
 014;AP069;Roken in de zwangerschap;0;
-014;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+014;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 014;AP071;Congenitale uterusanomalie;0;
 014;AP072;Trombocytopenie;0;
 014;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1101,12 +1101,12 @@ kaart;AP;label;juist;opmerking
 014;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 014;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 014;AP088;Congenitale afwijking bij eerder kind;0;
-014;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-014;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-014;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-014;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+014;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+014;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+014;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+014;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 015;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-015;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+015;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 015;AP003;Asherman in anamnese;0;
 015;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 015;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1126,7 +1126,7 @@ kaart;AP;label;juist;opmerking
 015;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 015;AP022;Dysmaturiteit in anamnese;0;
 015;AP023;Epilepsie met medicatie;0;
-015;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+015;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 015;AP025;Eerder kind met GBS-ziekte;0;
 015;AP026;GBS-urie in de huidige zwangerschap;0;
 015;AP027;Bichoriale gemelli;0;
@@ -1163,7 +1163,7 @@ kaart;AP;label;juist;opmerking
 015;AP066;Antifosfolipidensyndroom (APS);0;
 015;AP068;Gebruik van TNF-alfa-remmers;0;
 015;AP069;Roken in de zwangerschap;0;
-015;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+015;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 015;AP071;Congenitale uterusanomalie;0;
 015;AP072;Trombocytopenie;0;
 015;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1180,12 +1180,12 @@ kaart;AP;label;juist;opmerking
 015;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 015;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 015;AP088;Congenitale afwijking bij eerder kind;0;
-015;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-015;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-015;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-015;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+015;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+015;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+015;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+015;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 016;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-016;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+016;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 016;AP003;Asherman in anamnese;0;
 016;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 016;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1205,7 +1205,7 @@ kaart;AP;label;juist;opmerking
 016;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 016;AP022;Dysmaturiteit in anamnese;0;
 016;AP023;Epilepsie met medicatie;0;
-016;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+016;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 016;AP025;Eerder kind met GBS-ziekte;0;
 016;AP026;GBS-urie in de huidige zwangerschap;0;
 016;AP027;Bichoriale gemelli;0;
@@ -1242,7 +1242,7 @@ kaart;AP;label;juist;opmerking
 016;AP066;Antifosfolipidensyndroom (APS);0;
 016;AP068;Gebruik van TNF-alfa-remmers;0;
 016;AP069;Roken in de zwangerschap;0;
-016;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+016;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 016;AP071;Congenitale uterusanomalie;0;
 016;AP072;Trombocytopenie;0;
 016;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1259,12 +1259,12 @@ kaart;AP;label;juist;opmerking
 016;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 016;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 016;AP088;Congenitale afwijking bij eerder kind;0;
-016;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-016;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-016;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-016;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+016;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+016;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+016;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+016;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 017;AP001;Risicofactoren pre-eclampsie (Ascal);1;"1 (blijft): kaart zegt 'Ascal indicatie: Ja, ZD+'; review PKG verwierp alleen de redenering"
-017;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+017;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 017;AP003;Asherman in anamnese;0;
 017;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 017;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1284,7 +1284,7 @@ kaart;AP;label;juist;opmerking
 017;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 017;AP022;Dysmaturiteit in anamnese;1;
 017;AP023;Epilepsie met medicatie;0;
-017;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+017;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 017;AP025;Eerder kind met GBS-ziekte;0;
 017;AP026;GBS-urie in de huidige zwangerschap;0;
 017;AP027;Bichoriale gemelli;0;
@@ -1321,7 +1321,7 @@ kaart;AP;label;juist;opmerking
 017;AP066;Antifosfolipidensyndroom (APS);0;
 017;AP068;Gebruik van TNF-alfa-remmers;0;
 017;AP069;Roken in de zwangerschap;0;
-017;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+017;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 017;AP071;Congenitale uterusanomalie;0;
 017;AP072;Trombocytopenie;0;
 017;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1338,12 +1338,12 @@ kaart;AP;label;juist;opmerking
 017;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 017;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 017;AP088;Congenitale afwijking bij eerder kind;0;
-017;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-017;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-017;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-017;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+017;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+017;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+017;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+017;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 018;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-018;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+018;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 018;AP003;Asherman in anamnese;0;
 018;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 018;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1363,7 +1363,7 @@ kaart;AP;label;juist;opmerking
 018;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 018;AP022;Dysmaturiteit in anamnese;0;
 018;AP023;Epilepsie met medicatie;0;
-018;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+018;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 018;AP025;Eerder kind met GBS-ziekte;0;
 018;AP026;GBS-urie in de huidige zwangerschap;0;
 018;AP027;Bichoriale gemelli;0;
@@ -1400,7 +1400,7 @@ kaart;AP;label;juist;opmerking
 018;AP066;Antifosfolipidensyndroom (APS);0;
 018;AP068;Gebruik van TNF-alfa-remmers;0;
 018;AP069;Roken in de zwangerschap;0;
-018;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+018;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 018;AP071;Congenitale uterusanomalie;0;
 018;AP072;Trombocytopenie;0;
 018;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1417,12 +1417,12 @@ kaart;AP;label;juist;opmerking
 018;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 018;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 018;AP088;Congenitale afwijking bij eerder kind;0;
-018;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-018;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-018;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-018;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+018;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+018;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+018;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+018;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 019;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-019;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+019;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 019;AP003;Asherman in anamnese;0;
 019;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 019;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1442,7 +1442,7 @@ kaart;AP;label;juist;opmerking
 019;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 019;AP022;Dysmaturiteit in anamnese;0;
 019;AP023;Epilepsie met medicatie;0;
-019;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+019;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 019;AP025;Eerder kind met GBS-ziekte;0;
 019;AP026;GBS-urie in de huidige zwangerschap;0;
 019;AP027;Bichoriale gemelli;0;
@@ -1479,7 +1479,7 @@ kaart;AP;label;juist;opmerking
 019;AP066;Antifosfolipidensyndroom (APS);0;
 019;AP068;Gebruik van TNF-alfa-remmers;0;
 019;AP069;Roken in de zwangerschap;0;
-019;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+019;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 019;AP071;Congenitale uterusanomalie;0;
 019;AP072;Trombocytopenie;0;
 019;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1496,12 +1496,12 @@ kaart;AP;label;juist;opmerking
 019;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 019;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 019;AP088;Congenitale afwijking bij eerder kind;0;
-019;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-019;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-019;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-019;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+019;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+019;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+019;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+019;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 020;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; meerling"
-020;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+020;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 020;AP003;Asherman in anamnese;0;
 020;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 020;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1521,7 +1521,7 @@ kaart;AP;label;juist;opmerking
 020;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 020;AP022;Dysmaturiteit in anamnese;0;
 020;AP023;Epilepsie met medicatie;0;
-020;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+020;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 020;AP025;Eerder kind met GBS-ziekte;0;
 020;AP026;GBS-urie in de huidige zwangerschap;0;
 020;AP027;Bichoriale gemelli;1;
@@ -1558,7 +1558,7 @@ kaart;AP;label;juist;opmerking
 020;AP066;Antifosfolipidensyndroom (APS);0;
 020;AP068;Gebruik van TNF-alfa-remmers;0;
 020;AP069;Roken in de zwangerschap;0;
-020;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+020;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 020;AP071;Congenitale uterusanomalie;0;
 020;AP072;Trombocytopenie;0;
 020;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1575,12 +1575,12 @@ kaart;AP;label;juist;opmerking
 020;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 020;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 020;AP088;Congenitale afwijking bij eerder kind;0;
-020;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-020;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-020;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-020;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+020;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+020;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+020;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+020;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 021;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-021;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+021;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 021;AP003;Asherman in anamnese;0;
 021;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 021;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1600,7 +1600,7 @@ kaart;AP;label;juist;opmerking
 021;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 021;AP022;Dysmaturiteit in anamnese;1;
 021;AP023;Epilepsie met medicatie;0;
-021;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+021;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;1;"v6 voorstel 27-11: eerdere zwangerschap: PE geconstateerd bij 38 weken; ""PE ia"""
 021;AP025;Eerder kind met GBS-ziekte;0;
 021;AP026;GBS-urie in de huidige zwangerschap;0;
 021;AP027;Bichoriale gemelli;0;
@@ -1637,7 +1637,7 @@ kaart;AP;label;juist;opmerking
 021;AP066;Antifosfolipidensyndroom (APS);0;
 021;AP068;Gebruik van TNF-alfa-remmers;0;
 021;AP069;Roken in de zwangerschap;0;
-021;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+021;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 021;AP071;Congenitale uterusanomalie;0;
 021;AP072;Trombocytopenie;0;
 021;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1654,12 +1654,12 @@ kaart;AP;label;juist;opmerking
 021;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 021;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 021;AP088;Congenitale afwijking bij eerder kind;0;
-021;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-021;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-021;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-021;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+021;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+021;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+021;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+021;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 022;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-022;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+022;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 022;AP003;Asherman in anamnese;0;
 022;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 022;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1679,7 +1679,7 @@ kaart;AP;label;juist;opmerking
 022;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 022;AP022;Dysmaturiteit in anamnese;0;
 022;AP023;Epilepsie met medicatie;0;
-022;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+022;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;1;"v6 voorstel 27-11: eerdere zwangerschap: inleiding i.v.m. PE; ""PE i.a."""
 022;AP025;Eerder kind met GBS-ziekte;0;
 022;AP026;GBS-urie in de huidige zwangerschap;0;
 022;AP027;Bichoriale gemelli;0;
@@ -1716,7 +1716,7 @@ kaart;AP;label;juist;opmerking
 022;AP066;Antifosfolipidensyndroom (APS);0;
 022;AP068;Gebruik van TNF-alfa-remmers;0;
 022;AP069;Roken in de zwangerschap;0;
-022;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+022;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 022;AP071;Congenitale uterusanomalie;0;
 022;AP072;Trombocytopenie;0;
 022;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1733,12 +1733,12 @@ kaart;AP;label;juist;opmerking
 022;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 022;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 022;AP088;Congenitale afwijking bij eerder kind;0;
-022;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-022;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-022;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-022;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+022;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+022;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+022;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+022;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 023;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-023;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+023;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 023;AP003;Asherman in anamnese;0;
 023;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 023;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1758,7 +1758,7 @@ kaart;AP;label;juist;opmerking
 023;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 023;AP022;Dysmaturiteit in anamnese;1;
 023;AP023;Epilepsie met medicatie;0;
-023;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+023;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 023;AP025;Eerder kind met GBS-ziekte;0;
 023;AP026;GBS-urie in de huidige zwangerschap;0;
 023;AP027;Bichoriale gemelli;0;
@@ -1795,7 +1795,7 @@ kaart;AP;label;juist;opmerking
 023;AP066;Antifosfolipidensyndroom (APS);0;
 023;AP068;Gebruik van TNF-alfa-remmers;0;
 023;AP069;Roken in de zwangerschap;0;
-023;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+023;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 023;AP071;Congenitale uterusanomalie;0;
 023;AP072;Trombocytopenie;0;
 023;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1812,12 +1812,12 @@ kaart;AP;label;juist;opmerking
 023;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 023;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 023;AP088;Congenitale afwijking bij eerder kind;0;
-023;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-023;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-023;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-023;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+023;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+023;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+023;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+023;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 024;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-024;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+024;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 024;AP003;Asherman in anamnese;0;
 024;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 024;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1837,7 +1837,7 @@ kaart;AP;label;juist;opmerking
 024;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 024;AP022;Dysmaturiteit in anamnese;0;
 024;AP023;Epilepsie met medicatie;0;
-024;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+024;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 024;AP025;Eerder kind met GBS-ziekte;0;
 024;AP026;GBS-urie in de huidige zwangerschap;0;
 024;AP027;Bichoriale gemelli;0;
@@ -1874,7 +1874,7 @@ kaart;AP;label;juist;opmerking
 024;AP066;Antifosfolipidensyndroom (APS);0;
 024;AP068;Gebruik van TNF-alfa-remmers;0;
 024;AP069;Roken in de zwangerschap;0;
-024;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+024;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 024;AP071;Congenitale uterusanomalie;0;
 024;AP072;Trombocytopenie;0;
 024;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1891,12 +1891,12 @@ kaart;AP;label;juist;opmerking
 024;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 024;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 024;AP088;Congenitale afwijking bij eerder kind;0;
-024;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-024;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-024;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-024;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+024;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+024;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+024;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+024;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 025;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-025;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+025;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 025;AP003;Asherman in anamnese;0;
 025;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 025;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1916,7 +1916,7 @@ kaart;AP;label;juist;opmerking
 025;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 025;AP022;Dysmaturiteit in anamnese;0;
 025;AP023;Epilepsie met medicatie;0;
-025;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+025;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 025;AP025;Eerder kind met GBS-ziekte;0;
 025;AP026;GBS-urie in de huidige zwangerschap;0;
 025;AP027;Bichoriale gemelli;0;
@@ -1953,7 +1953,7 @@ kaart;AP;label;juist;opmerking
 025;AP066;Antifosfolipidensyndroom (APS);0;
 025;AP068;Gebruik van TNF-alfa-remmers;0;
 025;AP069;Roken in de zwangerschap;0;
-025;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+025;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 025;AP071;Congenitale uterusanomalie;0;
 025;AP072;Trombocytopenie;0;
 025;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -1970,12 +1970,12 @@ kaart;AP;label;juist;opmerking
 025;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 025;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 025;AP088;Congenitale afwijking bij eerder kind;0;
-025;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-025;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-025;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-025;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+025;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+025;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+025;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+025;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 026;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-026;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+026;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 026;AP003;Asherman in anamnese;0;
 026;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 026;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -1995,7 +1995,7 @@ kaart;AP;label;juist;opmerking
 026;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 026;AP022;Dysmaturiteit in anamnese;0;
 026;AP023;Epilepsie met medicatie;0;
-026;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+026;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 026;AP025;Eerder kind met GBS-ziekte;0;
 026;AP026;GBS-urie in de huidige zwangerschap;0;
 026;AP027;Bichoriale gemelli;0;
@@ -2032,7 +2032,7 @@ kaart;AP;label;juist;opmerking
 026;AP066;Antifosfolipidensyndroom (APS);0;
 026;AP068;Gebruik van TNF-alfa-remmers;0;
 026;AP069;Roken in de zwangerschap;0;
-026;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+026;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 026;AP071;Congenitale uterusanomalie;0;
 026;AP072;Trombocytopenie;0;
 026;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2049,12 +2049,12 @@ kaart;AP;label;juist;opmerking
 026;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 026;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 026;AP088;Congenitale afwijking bij eerder kind;0;
-026;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-026;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-026;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-026;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+026;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+026;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+026;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+026;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 027;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-027;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+027;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 027;AP003;Asherman in anamnese;0;
 027;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 027;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2074,7 +2074,7 @@ kaart;AP;label;juist;opmerking
 027;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 027;AP022;Dysmaturiteit in anamnese;0;
 027;AP023;Epilepsie met medicatie;0;
-027;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+027;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 027;AP025;Eerder kind met GBS-ziekte;0;
 027;AP026;GBS-urie in de huidige zwangerschap;0;
 027;AP027;Bichoriale gemelli;0;
@@ -2111,7 +2111,7 @@ kaart;AP;label;juist;opmerking
 027;AP066;Antifosfolipidensyndroom (APS);0;
 027;AP068;Gebruik van TNF-alfa-remmers;0;
 027;AP069;Roken in de zwangerschap;1;
-027;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+027;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 027;AP071;Congenitale uterusanomalie;0;
 027;AP072;Trombocytopenie;0;
 027;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2128,12 +2128,12 @@ kaart;AP;label;juist;opmerking
 027;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 027;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 027;AP088;Congenitale afwijking bij eerder kind;0;
-027;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-027;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-027;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-027;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+027;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+027;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+027;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+027;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 028;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-028;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+028;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 028;AP003;Asherman in anamnese;0;
 028;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 028;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2153,7 +2153,7 @@ kaart;AP;label;juist;opmerking
 028;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 028;AP022;Dysmaturiteit in anamnese;0;
 028;AP023;Epilepsie met medicatie;0;
-028;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+028;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 028;AP025;Eerder kind met GBS-ziekte;0;
 028;AP026;GBS-urie in de huidige zwangerschap;0;
 028;AP027;Bichoriale gemelli;0;
@@ -2190,7 +2190,7 @@ kaart;AP;label;juist;opmerking
 028;AP066;Antifosfolipidensyndroom (APS);0;
 028;AP068;Gebruik van TNF-alfa-remmers;0;
 028;AP069;Roken in de zwangerschap;1;
-028;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+028;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 028;AP071;Congenitale uterusanomalie;0;
 028;AP072;Trombocytopenie;0;
 028;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2207,12 +2207,12 @@ kaart;AP;label;juist;opmerking
 028;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 028;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 028;AP088;Congenitale afwijking bij eerder kind;0;
-028;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-028;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-028;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-028;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+028;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+028;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+028;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+028;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 029;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; nullipara"
-029;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+029;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 029;AP003;Asherman in anamnese;0;
 029;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 029;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2232,7 +2232,7 @@ kaart;AP;label;juist;opmerking
 029;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 029;AP022;Dysmaturiteit in anamnese;0;
 029;AP023;Epilepsie met medicatie;0;
-029;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+029;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 029;AP025;Eerder kind met GBS-ziekte;0;
 029;AP026;GBS-urie in de huidige zwangerschap;0;
 029;AP027;Bichoriale gemelli;0;
@@ -2269,7 +2269,7 @@ kaart;AP;label;juist;opmerking
 029;AP066;Antifosfolipidensyndroom (APS);0;
 029;AP068;Gebruik van TNF-alfa-remmers;0;
 029;AP069;Roken in de zwangerschap;0;
-029;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+029;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 029;AP071;Congenitale uterusanomalie;0;
 029;AP072;Trombocytopenie;0;
 029;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2286,12 +2286,12 @@ kaart;AP;label;juist;opmerking
 029;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 029;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 029;AP088;Congenitale afwijking bij eerder kind;0;
-029;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-029;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-029;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-029;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+029;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+029;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+029;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+029;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 030;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-030;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+030;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 030;AP003;Asherman in anamnese;0;
 030;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 030;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2311,7 +2311,7 @@ kaart;AP;label;juist;opmerking
 030;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 030;AP022;Dysmaturiteit in anamnese;0;
 030;AP023;Epilepsie met medicatie;0;
-030;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+030;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 030;AP025;Eerder kind met GBS-ziekte;0;
 030;AP026;GBS-urie in de huidige zwangerschap;0;
 030;AP027;Bichoriale gemelli;0;
@@ -2348,7 +2348,7 @@ kaart;AP;label;juist;opmerking
 030;AP066;Antifosfolipidensyndroom (APS);0;
 030;AP068;Gebruik van TNF-alfa-remmers;0;
 030;AP069;Roken in de zwangerschap;0;
-030;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+030;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 030;AP071;Congenitale uterusanomalie;0;
 030;AP072;Trombocytopenie;0;
 030;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2365,12 +2365,12 @@ kaart;AP;label;juist;opmerking
 030;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 030;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 030;AP088;Congenitale afwijking bij eerder kind;0;
-030;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-030;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-030;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-030;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+030;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+030;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+030;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+030;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 031;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-031;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+031;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 031;AP003;Asherman in anamnese;0;
 031;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 031;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2390,7 +2390,7 @@ kaart;AP;label;juist;opmerking
 031;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 031;AP022;Dysmaturiteit in anamnese;0;
 031;AP023;Epilepsie met medicatie;0;
-031;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+031;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 031;AP025;Eerder kind met GBS-ziekte;0;
 031;AP026;GBS-urie in de huidige zwangerschap;0;
 031;AP027;Bichoriale gemelli;0;
@@ -2427,7 +2427,7 @@ kaart;AP;label;juist;opmerking
 031;AP066;Antifosfolipidensyndroom (APS);0;
 031;AP068;Gebruik van TNF-alfa-remmers;0;
 031;AP069;Roken in de zwangerschap;0;
-031;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+031;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 031;AP071;Congenitale uterusanomalie;0;
 031;AP072;Trombocytopenie;0;
 031;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2443,13 +2443,13 @@ kaart;AP;label;juist;opmerking
 031;AP085;Acute fatty liver of pregnancy in anamnese;0;
 031;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 031;AP087;ABO-bloedgroepantagonisme in anamnese;0;
-031;AP088;Congenitale afwijking bij eerder kind;1;v6 verscherpt: nakijken of de positieve bevinding niet uit de huidige zwangerschap komt
-031;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-031;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-031;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-031;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+031;AP088;Congenitale afwijking bij eerder kind;1;"v6 verscherpt: nakijken of de positieve bevinding niet uit de huidige zwangerschap komt; nagekeken 27-11: blijft 1"
+031;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+031;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+031;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+031;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 032;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-032;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+032;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 032;AP003;Asherman in anamnese;0;
 032;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 032;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2469,7 +2469,7 @@ kaart;AP;label;juist;opmerking
 032;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 032;AP022;Dysmaturiteit in anamnese;1;
 032;AP023;Epilepsie met medicatie;0;
-032;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+032;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 032;AP025;Eerder kind met GBS-ziekte;0;
 032;AP026;GBS-urie in de huidige zwangerschap;0;
 032;AP027;Bichoriale gemelli;0;
@@ -2506,7 +2506,7 @@ kaart;AP;label;juist;opmerking
 032;AP066;Antifosfolipidensyndroom (APS);0;
 032;AP068;Gebruik van TNF-alfa-remmers;0;
 032;AP069;Roken in de zwangerschap;0;
-032;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+032;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 032;AP071;Congenitale uterusanomalie;0;
 032;AP072;Trombocytopenie;0;
 032;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2523,12 +2523,12 @@ kaart;AP;label;juist;opmerking
 032;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 032;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 032;AP088;Congenitale afwijking bij eerder kind;0;
-032;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-032;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-032;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-032;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+032;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+032;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+032;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+032;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 033;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-033;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+033;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 033;AP003;Asherman in anamnese;0;
 033;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 033;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2548,7 +2548,7 @@ kaart;AP;label;juist;opmerking
 033;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 033;AP022;Dysmaturiteit in anamnese;0;
 033;AP023;Epilepsie met medicatie;0;
-033;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+033;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;1;"v6 voorstel 27-11: eerdere zwangerschap: verdenking PE bij 37 weken; ""PE i.a."""
 033;AP025;Eerder kind met GBS-ziekte;0;
 033;AP026;GBS-urie in de huidige zwangerschap;0;
 033;AP027;Bichoriale gemelli;0;
@@ -2585,7 +2585,7 @@ kaart;AP;label;juist;opmerking
 033;AP066;Antifosfolipidensyndroom (APS);0;
 033;AP068;Gebruik van TNF-alfa-remmers;1;
 033;AP069;Roken in de zwangerschap;0;
-033;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+033;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 033;AP071;Congenitale uterusanomalie;0;
 033;AP072;Trombocytopenie;0;
 033;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2602,12 +2602,12 @@ kaart;AP;label;juist;opmerking
 033;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 033;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 033;AP088;Congenitale afwijking bij eerder kind;0;
-033;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-033;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-033;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-033;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+033;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+033;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+033;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+033;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 034;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-034;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+034;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 034;AP003;Asherman in anamnese;0;
 034;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 034;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2627,7 +2627,7 @@ kaart;AP;label;juist;opmerking
 034;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 034;AP022;Dysmaturiteit in anamnese;0;
 034;AP023;Epilepsie met medicatie;0;
-034;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+034;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 034;AP025;Eerder kind met GBS-ziekte;0;
 034;AP026;GBS-urie in de huidige zwangerschap;0;
 034;AP027;Bichoriale gemelli;0;
@@ -2664,7 +2664,7 @@ kaart;AP;label;juist;opmerking
 034;AP066;Antifosfolipidensyndroom (APS);0;
 034;AP068;Gebruik van TNF-alfa-remmers;0;
 034;AP069;Roken in de zwangerschap;0;
-034;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+034;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 034;AP071;Congenitale uterusanomalie;0;
 034;AP072;Trombocytopenie;0;
 034;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2681,10 +2681,10 @@ kaart;AP;label;juist;opmerking
 034;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 034;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 034;AP088;Congenitale afwijking bij eerder kind;0;
-034;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-034;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-034;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-034;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+034;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+034;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+034;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+034;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 035;AP001;Risicofactoren pre-eclampsie (Ascal);1;
 035;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
 035;AP003;Asherman in anamnese;0;
@@ -2765,7 +2765,7 @@ kaart;AP;label;juist;opmerking
 035;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
 035;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
 036;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-036;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+036;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 036;AP003;Asherman in anamnese;0;
 036;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 036;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2785,7 +2785,7 @@ kaart;AP;label;juist;opmerking
 036;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 036;AP022;Dysmaturiteit in anamnese;0;
 036;AP023;Epilepsie met medicatie;0;
-036;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+036;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 036;AP025;Eerder kind met GBS-ziekte;0;
 036;AP026;GBS-urie in de huidige zwangerschap;0;
 036;AP027;Bichoriale gemelli;0;
@@ -2822,7 +2822,7 @@ kaart;AP;label;juist;opmerking
 036;AP066;Antifosfolipidensyndroom (APS);0;
 036;AP068;Gebruik van TNF-alfa-remmers;0;
 036;AP069;Roken in de zwangerschap;0;
-036;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+036;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 036;AP071;Congenitale uterusanomalie;0;
 036;AP072;Trombocytopenie;0;
 036;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2839,12 +2839,12 @@ kaart;AP;label;juist;opmerking
 036;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 036;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 036;AP088;Congenitale afwijking bij eerder kind;0;
-036;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-036;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-036;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-036;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+036;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+036;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+036;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+036;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 037;AP001;Risicofactoren pre-eclampsie (Ascal);1;"methode A (samengesteld, 15-10): 0 -> 1; zus van de zwangere had pre-eclampsie"
-037;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+037;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 037;AP003;Asherman in anamnese;0;
 037;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 037;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2864,7 +2864,7 @@ kaart;AP;label;juist;opmerking
 037;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 037;AP022;Dysmaturiteit in anamnese;0;
 037;AP023;Epilepsie met medicatie;0;
-037;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+037;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 037;AP025;Eerder kind met GBS-ziekte;0;
 037;AP026;GBS-urie in de huidige zwangerschap;0;
 037;AP027;Bichoriale gemelli;0;
@@ -2901,7 +2901,7 @@ kaart;AP;label;juist;opmerking
 037;AP066;Antifosfolipidensyndroom (APS);0;
 037;AP068;Gebruik van TNF-alfa-remmers;0;
 037;AP069;Roken in de zwangerschap;0;
-037;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+037;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 037;AP071;Congenitale uterusanomalie;0;
 037;AP072;Trombocytopenie;0;
 037;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2918,12 +2918,12 @@ kaart;AP;label;juist;opmerking
 037;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 037;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 037;AP088;Congenitale afwijking bij eerder kind;0;
-037;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-037;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-037;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-037;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+037;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+037;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+037;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+037;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 038;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-038;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+038;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 038;AP003;Asherman in anamnese;0;
 038;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 038;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -2943,7 +2943,7 @@ kaart;AP;label;juist;opmerking
 038;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 038;AP022;Dysmaturiteit in anamnese;0;
 038;AP023;Epilepsie met medicatie;0;
-038;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+038;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 038;AP025;Eerder kind met GBS-ziekte;0;
 038;AP026;GBS-urie in de huidige zwangerschap;0;
 038;AP027;Bichoriale gemelli;0;
@@ -2980,7 +2980,7 @@ kaart;AP;label;juist;opmerking
 038;AP066;Antifosfolipidensyndroom (APS);0;
 038;AP068;Gebruik van TNF-alfa-remmers;0;
 038;AP069;Roken in de zwangerschap;0;
-038;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+038;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 038;AP071;Congenitale uterusanomalie;0;
 038;AP072;Trombocytopenie;0;
 038;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -2997,12 +2997,12 @@ kaart;AP;label;juist;opmerking
 038;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 038;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 038;AP088;Congenitale afwijking bij eerder kind;0;
-038;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-038;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-038;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-038;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+038;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+038;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+038;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+038;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 039;AP001;Risicofactoren pre-eclampsie (Ascal);0;
-039;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+039;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 039;AP003;Asherman in anamnese;0;
 039;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 039;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -3022,7 +3022,7 @@ kaart;AP;label;juist;opmerking
 039;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 039;AP022;Dysmaturiteit in anamnese;0;
 039;AP023;Epilepsie met medicatie;0;
-039;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+039;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 039;AP025;Eerder kind met GBS-ziekte;0;
 039;AP026;GBS-urie in de huidige zwangerschap;0;
 039;AP027;Bichoriale gemelli;0;
@@ -3059,7 +3059,7 @@ kaart;AP;label;juist;opmerking
 039;AP066;Antifosfolipidensyndroom (APS);0;
 039;AP068;Gebruik van TNF-alfa-remmers;0;
 039;AP069;Roken in de zwangerschap;0;
-039;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+039;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 039;AP071;Congenitale uterusanomalie;0;
 039;AP072;Trombocytopenie;0;
 039;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -3076,12 +3076,12 @@ kaart;AP;label;juist;opmerking
 039;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 039;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 039;AP088;Congenitale afwijking bij eerder kind;0;
-039;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-039;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-039;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-039;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+039;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+039;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+039;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+039;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
 040;AP001;Risicofactoren pre-eclampsie (Ascal);1;
-040;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden"
+040;AP002;Perinatale sterfte of asfyxie in de anamnese, of IUVD nu;0;"v6 verbreed: IUVD vanaf 22+0 weken in de huidige zwangerschap (was: alleen eerder kind); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 040;AP003;Asherman in anamnese;0;
 040;AP004;Bariatrische chirurgie i.a. BMI 30-40;0;
 040;AP005;Bariatrische chirurgie i.a. BMI >40;0;
@@ -3101,7 +3101,7 @@ kaart;AP;label;juist;opmerking
 040;AP020;Drugsgebruik;0;v6 samengevoegd uit AP020=0, AP021=0
 040;AP022;Dysmaturiteit in anamnese;1;
 040;AP023;Epilepsie met medicatie;0;
-040;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden"
+040;AP024;Zwangerschapsgerelateerde hypertensieve aandoening in de anamnese;0;"v6 verbreed: PIH, PE, HELLP of eclampsie in een eerdere zwangerschap bij elke termijn (was: ernstige PE/HELLP <34 w); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 040;AP025;Eerder kind met GBS-ziekte;0;
 040;AP026;GBS-urie in de huidige zwangerschap;0;
 040;AP027;Bichoriale gemelli;0;
@@ -3138,7 +3138,7 @@ kaart;AP;label;juist;opmerking
 040;AP066;Antifosfolipidensyndroom (APS);0;
 040;AP068;Gebruik van TNF-alfa-remmers;0;
 040;AP069;Roken in de zwangerschap;0;
-040;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden"
+040;AP070;Velamenteuze navelstrenginsertie of vasa praevia;0;"v6 verbreed: vasa praevia vastgesteld of vermoed (was: alleen velamenteuze insertie met vasa praevia uitgesloten); kaart nakijken: kan door verbreding positief worden; nagekeken 27-11: blijft 0"
 040;AP071;Congenitale uterusanomalie;0;
 040;AP072;Trombocytopenie;0;
 040;AP073;Langdurig/prematuur gebroken vliezen (PROM/PPROM);0;
@@ -3155,7 +3155,7 @@ kaart;AP;label;juist;opmerking
 040;AP086;Systemische lupus erythematodes met of zonder positieve ENA;0;
 040;AP087;ABO-bloedgroepantagonisme in anamnese;0;
 040;AP088;Congenitale afwijking bij eerder kind;0;
-040;AP089;Afwijkende prenatale screening (huidige zwangerschap);;v6 nieuw: te scoren
-040;AP090;GUO-indicatie (huidige zwangerschap);;v6 nieuw: te scoren
-040;AP091;(Naderende) serotiniteit;;v6 nieuw: te scoren
-040;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);;v6 nieuw: te scoren
+040;AP089;Afwijkende prenatale screening (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+040;AP090;GUO-indicatie (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
+040;AP091;(Naderende) serotiniteit;0;v6 voorstel 27-11: geen aanwijzing in de kaart
+040;AP092;Afwijkende hoeveelheid vruchtwater (huidige zwangerschap);0;v6 voorstel 27-11: geen aanwijzing in de kaart
