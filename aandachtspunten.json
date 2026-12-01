@@ -1,6 +1,6 @@
-# version 6.0
-# updated at 20-11-2026
-# gegenereerd uit 261120_Prompts_aandachtspunten_v6.0.xlsx met build_aandachtspunten_json.py
+# version 6.1
+# updated at 01-12-2026
+# gegenereerd uit 261201_Prompts_aandachtspunten_v6.1.xlsx met build_aandachtspunten_json.py
 
 {
   "AANDACHTSPUNTEN": [
@@ -1563,7 +1563,7 @@
       "id": "AP052",
       "label": "Risicofactoren trombose (zwangerschap en kraambed)",
       "categorie": "Indicatie",
-      "betekenis": "Risicofactoren bij de zwangere voor tromboseprofylaxe in de zwangerschap en/of het kraambed (volgens het lokale protocol); welk regime nodig is, beslist de zorgverlener. Positief wanneer: De passage noemt één van de factoren uit de lijst. Niet positief wanneer: 'Geen trombose in de voorgeschiedenis'; trombofilie expliciet uitgesloten; antistolling om een niet-trombotische reden; alleen steunkousen; een eerdere zwangerschap zonder complicaties. Therapeutische antistolling in deze zwangerschap is een apart aandachtspunt (therapeutische antistolling tijdens zwangerschap of kraambed).",
+      "betekenis": "Risicofactoren bij de zwangere voor tromboseprofylaxe in de zwangerschap en/of het kraambed (volgens het lokale protocol); welk regime nodig is, beslist de zorgverlener. Positief wanneer: De passage noemt één van de factoren uit de lijst. Niet positief wanneer: 'Geen trombose in de voorgeschiedenis'; trombofilie expliciet uitgesloten; antistolling om een niet-trombotische reden; alleen steunkousen; een eerdere zwangerschap zonder complicaties; een sectio, fluxus, pre-eclampsie, infectie of transfusie bij een eerdere bevalling zonder trombose. Therapeutische antistolling in deze zwangerschap is een apart aandachtspunt (therapeutische antistolling tijdens zwangerschap of kraambed).",
       "omschrijving": "Risicofactoren bij de zwangere voor tromboseprofylaxe in de zwangerschap en/of het kraambed (volgens het lokale protocol); welk regime nodig is, beslist de zorgverlener.",
       "zoekwoorden": [
         "trombo",
@@ -1608,7 +1608,7 @@
       "python_regel": "",
       "python_voorwaarde": "",
       "python_factor": "bmi > 30",
-      "factoren": "Eerdere trombose (DVT, longembolie, VTE), met elke uitlokking (pil/oestrogenen, zwangerschap, kraambed, operatie onder narcose, immobilisatie, kanker) of zonder aanleiding; recidiverende trombose; trombofilie: factor V Leiden, protrombinemutatie, dubbelheterozygotie, antitrombinedeficiëntie, proteïne C-deficiëntie, proteïne S-deficiëntie (homozygoot of heterozygoot); trombose bij een eerstegraads familielid (ouder, broer/zus, kind); gebruik van LMWH of een plan voor tromboseprofylaxe tijdens de zwangerschap, het kraambed of na een sectio; risicofactoren rond de bevalling: sectio, fluxus/HPP ≥ 1000 ml, BMI > 30, roken > 10 sigaretten per dag, pre-eclampsie, infectie, bloedtransfusie.",
+      "factoren": "Eerdere trombose (DVT, longembolie, VTE), met elke uitlokking (pil/oestrogenen, zwangerschap, kraambed, operatie onder narcose, immobilisatie, kanker) of zonder aanleiding; recidiverende trombose; trombofilie: factor V Leiden, protrombinemutatie, dubbelheterozygotie, antitrombinedeficiëntie, proteïne C-deficiëntie, proteïne S-deficiëntie (homozygoot of heterozygoot); trombose bij een eerstegraads familielid (ouder, broer/zus, kind); gebruik van LMWH of een plan voor tromboseprofylaxe tijdens de zwangerschap, het kraambed of na een sectio; risicofactoren rond de komende bevalling, dus in deze zwangerschap: BMI > 30, roken > 10 sigaretten per dag, pre-eclampsie nu, een geplande sectio. Bij een eerdere bevalling telt alleen een trombose of tromboseprofylaxe; een sectio, fluxus/HPP, pre-eclampsie, infectie of bloedtransfusie bij een eerdere bevalling is géén factor.",
       "samengesteld": true,
       "familie_telt": true
     },
@@ -2949,8 +2949,8 @@
       "id": "AP089",
       "label": "Afwijkende prenatale screening (huidige zwangerschap)",
       "categorie": "Huidige zwangerschap",
-      "betekenis": "Een afwijkende uitslag van de prenatale screening op chromosomale afwijkingen in de huidige zwangerschap. Positief wanneer: De passage noemt in deze zwangerschap een afwijkende NIPT of combinatietest (verhoogd risico, bijv. op trisomie 21, 18 of 13), een NIPT-nevenbevinding, of vervolgdiagnostiek (vlokkentest, vruchtwaterpunctie) wegens zo'n uitslag. Niet positief wanneer: Een normale of laag-risico-uitslag; een aangevraagde, geplande of afgeziene screening; een afwijkende screening in een eerdere zwangerschap (dat valt onder congenitale afwijking bij een eerder kind); invasieve diagnostiek om een andere reden (bijv. dragerschap van de ouders).",
-      "omschrijving": "Een afwijkende uitslag van de prenatale screening op chromosomale afwijkingen in de huidige zwangerschap.",
+      "betekenis": "Een afwijkende uitslag van de prenatale screening op chromosomale afwijkingen in de huidige zwangerschap. Let op: counseling, een wens, een aanvraag of een afspraak voor NIPT of combinatietest is géén uitslag en telt niet ('NIPT aangevraagd', 'couns PNS NIPT/ETSEO/TTSEO +', 'wensen NIPT', 'NIPT-formulier mee'). Alleen een afwijkende uitslag telt. Positief wanneer: De passage noemt in deze zwangerschap een afwijkende NIPT of combinatietest (verhoogd risico, bijv. op trisomie 21, 18 of 13), een NIPT-nevenbevinding, of vervolgdiagnostiek (vlokkentest, vruchtwaterpunctie) wegens zo'n uitslag. Niet positief wanneer: Een normale of laag-risico-uitslag; een aangevraagde, geplande of afgeziene screening; een afwijkende screening in een eerdere zwangerschap (dat valt onder congenitale afwijking bij een eerder kind); invasieve diagnostiek om een andere reden (bijv. dragerschap van de ouders).",
+      "omschrijving": "Een afwijkende uitslag van de prenatale screening op chromosomale afwijkingen in de huidige zwangerschap. Let op: counseling, een wens, een aanvraag of een afspraak voor NIPT of combinatietest is géén uitslag en telt niet ('NIPT aangevraagd', 'couns PNS NIPT/ETSEO/TTSEO +', 'wensen NIPT', 'NIPT-formulier mee'). Alleen een afwijkende uitslag telt.",
       "zoekwoorden": [
         "[NIPT]",
         "combinatietest",
@@ -2986,8 +2986,8 @@
       "id": "AP090",
       "label": "GUO-indicatie (huidige zwangerschap)",
       "categorie": "Huidige zwangerschap",
-      "betekenis": "Een indicatie voor of verwijzing naar geavanceerd ultrageluidonderzoek (GUO) in de huidige zwangerschap, of een echobevinding bij de foetus die daartoe leidt. Positief wanneer: De passage noemt in deze zwangerschap een GUO-indicatie of -verwijzing (GUO1 bij verhoogd risico op een congenitale afwijking, GUO2 bij een vermoeden van een afwijking); een softmarker, zoals een singuliere navelstrengarterie (SUA, tweevatsnavelstreng) of een echodense darm; een (verdenking op een) structurele afwijking bij de ETSEO, SEO of TTSEO; of een verwijzing naar de tweede of derde lijn vanwege de foetus. Niet positief wanneer: Een normale (ET)SEO of 'geen afwijkingen gezien'; een geplande routine-SEO; alleen een risicofactor (bijv. diabetes of medicatie) zonder vermelde GUO-indicatie of verwijzing; alleen afwijkende groei, placentaligging of vruchtwater (daarvoor zijn aparte aandachtspunten); een bevinding in een eerdere zwangerschap (dat valt onder congenitale afwijking bij een eerder kind).",
-      "omschrijving": "Een indicatie voor of verwijzing naar geavanceerd ultrageluidonderzoek (GUO) in de huidige zwangerschap, of een echobevinding bij de foetus die daartoe leidt.",
+      "betekenis": "Een indicatie voor of verwijzing naar geavanceerd ultrageluidonderzoek (GUO) in de huidige zwangerschap, of een echobevinding bij de foetus die daartoe leidt. Let op: de routine-echo's (termijnecho, ETSEO/13-wekenecho, SEO/TTSEO/20-wekenecho) tellen niet zolang er geen afwijking of GUO-indicatie bij staat: counseling, een wens, een aanvraag, een afspraak of een normale uitslag is nee ('ETSEO gepland', 'couns PNS NIPT/ETSEO/TTSEO +', 'ETSEO afspraak gemaakt', 'SEO gb'). Positief wanneer: De passage noemt in deze zwangerschap een GUO-indicatie of -verwijzing (GUO1 bij verhoogd risico op een congenitale afwijking, GUO2 bij een vermoeden van een afwijking); een softmarker, zoals een singuliere navelstrengarterie (SUA, tweevatsnavelstreng) of een echodense darm; een (verdenking op een) structurele afwijking bij de ETSEO, SEO of TTSEO; of een verwijzing naar de tweede of derde lijn vanwege de foetus. Niet positief wanneer: Een normale (ET)SEO of 'geen afwijkingen gezien'; een geplande routine-SEO; alleen een risicofactor (bijv. diabetes of medicatie) zonder vermelde GUO-indicatie of verwijzing; alleen afwijkende groei, placentaligging of vruchtwater (daarvoor zijn aparte aandachtspunten); een bevinding in een eerdere zwangerschap (dat valt onder congenitale afwijking bij een eerder kind).",
+      "omschrijving": "Een indicatie voor of verwijzing naar geavanceerd ultrageluidonderzoek (GUO) in de huidige zwangerschap, of een echobevinding bij de foetus die daartoe leidt. Let op: de routine-echo's (termijnecho, ETSEO/13-wekenecho, SEO/TTSEO/20-wekenecho) tellen niet zolang er geen afwijking of GUO-indicatie bij staat: counseling, een wens, een aanvraag, een afspraak of een normale uitslag is nee ('ETSEO gepland', 'couns PNS NIPT/ETSEO/TTSEO +', 'ETSEO afspraak gemaakt', 'SEO gb').",
       "zoekwoorden": [
         "[GUO]",
         "GUO1",
